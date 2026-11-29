@@ -1,0 +1,81 @@
+1789-    .line 823
+1790-    iget-object v2, v1, La7/v;->Z:Ljava/lang/Object;
+1791-
+1792-    .line 824
+1793-    .line 825
+1794-    check-cast v2, Ltn/b0;
+1795-
+1796-    .line 826
+1797-    .line 827
+1798-    const-string v3, "Accept"
+1799-
+1800-    .line 828
+1801-    .line 829
+1802-    const-string v4, "application/json"
+1803-
+1804-    .line 830
+1805-    .line 831
+1806-    invoke-virtual {v2, v3, v4}, Ltn/b0;->b(Ljava/lang/String;Ljava/lang/String;)V
+1807-
+1808-    .line 832
+1809-    .line 833
+1810-    .line 834
+1811-    const-string v2, "Content-Type"
+1812-
+1813-    .line 835
+1814-    .line 836
+1815-    invoke-virtual {v1, v2, v4}, La7/v;->M(Ljava/lang/String;Ljava/lang/String;)V
+1816-
+1817-    .line 837
+1818-    .line 838
+1819-    .line 839
+1820-    sget-object v2, Lcom/ahd/jaib/NativeStore;->a:Lcom/ahd/jaib/NativeStore;
+1821-
+1822-    .line 840
+1823-    .line 841
+1824:    invoke-virtual {v2}, Lcom/ahd/jaib/NativeStore;->getAppAuth()Ljava/lang/String;
+1825-
+1826-    .line 842
+1827-    .line 843
+1828-    .line 844
+1829-    move-result-object v2
+1830-
+1831-    .line 845
+1832-    new-instance v3, Ljava/lang/StringBuilder;
+1833-
+1834-    .line 846
+1835-    .line 847
+1836-    const-string v4, "Basic "
+1837-
+1838-    .line 848
+1839-    .line 849
+1840-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+1841-
+1842-    .line 850
+1843-    .line 851
+1844-    .line 852
+1845-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+1846-
+1847-    .line 853
+1848-    .line 854
+1849-    .line 855
+1850-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+1851-
+1852-    .line 856
+1853-    .line 857
+1854-    .line 858
+1855-    move-result-object v2
+1856-
+1857-    .line 859
+1858-    const-string v3, "Authorization"
+1859-
+1860-    .line 860
+1861-    .line 861
+1862-    invoke-virtual {v1, v3, v2}, La7/v;->M(Ljava/lang/String;Ljava/lang/String;)V
+1863-
+1864-    .line 862
+1865-    .line 863
+1866-    .line 864
+1867-    new-instance v2, Lv/e1;
+1868-
+1869-    .line 865

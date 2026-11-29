@@ -1,0 +1,15 @@
+smali/aa/c.smali:56:            value = "Authorization"
+smali/aa/c.smali:148:            value = "Authorization"
+smali/aa/c.smali:180:            value = "Authorization"
+smali/aa/c.smali:212:            value = "Authorization"
+smali/aa/e.smali:2532:    const-string p1, "Authorization"
+smali/aa/g.smali:1824:    invoke-virtual {v2}, Lcom/ahd/jaib/NativeStore;->getAppAuth()Ljava/lang/String;
+smali/aa/g.smali:1836:    const-string v4, "Basic "
+smali/aa/g.smali:1858:    const-string v3, "Authorization"
+smali/ci/eb.smali:84:    const-string v0, "Proxy-Authorization"
+smali/ci/j1.smali:592:    const-string v0, "Proxy-Authorization"
+smali/com/ahd/jaib/NativeStore.smali:17:        "getAppAuth",
+smali/com/ahd/jaib/NativeStore.smali:73:.method public final native getAppAuth()Ljava/lang/String;
+smali/dk/c.smali:696:    const-string v13, "Authorization"
+smali/yq/c.smali:899:    const-string v0, "Authorization"
+smali/yq/c.smali:931:    const-string v0, "Proxy-Authorization"

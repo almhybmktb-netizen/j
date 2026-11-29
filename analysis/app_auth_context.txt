@@ -1,0 +1,91 @@
+    .line 818
+    .line 819
+    invoke-virtual {v1}, Lv/e1;->B()La7/v;
+
+    .line 820
+    .line 821
+    .line 822
+    move-result-object v1
+
+    .line 823
+    iget-object v2, v1, La7/v;->Z:Ljava/lang/Object;
+
+    .line 824
+    .line 825
+    check-cast v2, Ltn/b0;
+
+    .line 826
+    .line 827
+    const-string v3, "Accept"
+
+    .line 828
+    .line 829
+    const-string v4, "application/json"
+
+    .line 830
+    .line 831
+    invoke-virtual {v2, v3, v4}, Ltn/b0;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 832
+    .line 833
+    .line 834
+    const-string v2, "Content-Type"
+
+    .line 835
+    .line 836
+    invoke-virtual {v1, v2, v4}, La7/v;->M(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 837
+    .line 838
+    .line 839
+    sget-object v2, Lcom/ahd/jaib/NativeStore;->a:Lcom/ahd/jaib/NativeStore;
+
+    .line 840
+    .line 841
+    invoke-virtual {v2}, Lcom/ahd/jaib/NativeStore;->getAppAuth()Ljava/lang/String;
+
+    .line 842
+    .line 843
+    .line 844
+    move-result-object v2
+
+    .line 845
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    .line 846
+    .line 847
+    const-string v4, "Basic "
+
+    .line 848
+    .line 849
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 850
+    .line 851
+    .line 852
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 853
+    .line 854
+    .line 855
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 856
+    .line 857
+    .line 858
+    move-result-object v2
+
+    .line 859
+    const-string v3, "Authorization"
+
+    .line 860
+    .line 861
+    invoke-virtual {v1, v3, v2}, La7/v;->M(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 862
+    .line 863
+    .line 864
+    new-instance v2, Lv/e1;
+
+    .line 865
+    .line 866

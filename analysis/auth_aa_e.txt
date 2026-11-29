@@ -1,0 +1,66 @@
+    .line 374
+    .line 375
+    check-cast p2, Ltn/b0;
+
+    .line 376
+    .line 377
+    invoke-virtual {p2, p1}, Ltn/b0;->g(Ljava/lang/String;)V
+
+    .line 378
+    .line 379
+    .line 380
+    :cond_1a
+    iget-object p1, v3, Lv/e1;->Y:Ljava/lang/Object;
+
+    .line 381
+    .line 382
+    check-cast p1, Lxq/p;
+
+    .line 383
+    .line 384
+    invoke-static {p1, v2}, Lyq/e;->a(Lxq/p;Lxq/p;)Z
+
+    .line 385
+    .line 386
+    .line 387
+    move-result p1
+
+    .line 388
+    if-nez p1, :cond_1b
+
+    .line 389
+    .line 390
+    const-string p1, "Authorization"
+
+    .line 391
+    .line 392
+    iget-object p2, v1, La7/v;->Z:Ljava/lang/Object;
+
+    .line 393
+    .line 394
+    check-cast p2, Ltn/b0;
+
+    .line 395
+    .line 396
+    invoke-virtual {p2, p1}, Ltn/b0;->g(Ljava/lang/String;)V
+
+    .line 397
+    .line 398
+    .line 399
+    :cond_1b
+    iput-object v2, v1, La7/v;->X:Ljava/lang/Object;
+
+    .line 400
+    .line 401
+    new-instance p1, Lv/e1;
+
+    .line 402
+    .line 403
+    invoke-direct {p1, v1}, Lv/e1;-><init>(La7/v;)V
+
+    .line 404
+    .line 405
+    .line 406
+    return-object p1
+
+    :pswitch_data_0

@@ -1,0 +1,56 @@
+    .line 73
+    .line 74
+    .line 75
+    invoke-static {v12}, Landroid/net/TrafficStats;->setThreadStatsTag(I)V
+
+    .line 76
+    .line 77
+    .line 78
+    invoke-virtual {v6, v4, v3}, Lfk/c;->c(Ljava/net/URL;Ljava/lang/String;)Ljava/net/HttpURLConnection;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v12
+
+    .line 82
+    :try_start_0
+    const-string v13, "POST"
+
+    .line 83
+    .line 84
+    invoke-virtual {v12, v13}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
+
+    .line 85
+    .line 86
+    .line 87
+    const-string v13, "Authorization"
+
+    .line 88
+    .line 89
+    new-instance v14, Ljava/lang/StringBuilder;
+
+    .line 90
+    .line 91
+    invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 92
+    .line 93
+    .line 94
+    const-string v15, "FIS_v2 "
+
+    .line 95
+    .line 96
+    invoke-virtual {v14, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 97
+    .line 98
+    .line 99
+    invoke-virtual {v14, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 100
+    .line 101
+    .line 102
+    invoke-virtual {v14}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 103

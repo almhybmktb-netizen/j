@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <array name="crypto_fingerprint_fallback_prefixes" />
+    <string-array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </string-array>
+    <string-array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </string-array>
+    <string-array name="repeatTitles">
+        <item>يومي</item>
+        <item>أسبوعي</item>
+        <item>شهري</item>
+    </string-array>
+    <string-array name="weekDays">
+        <item>السبت</item>
+        <item>الأحد</item>
+        <item>الاثنين</item>
+        <item>الثلاثاء</item>
+        <item>الأربعاء</item>
+        <item>الخميس</item>
+        <item>الجمعة</item>
+    </string-array>
+    <string-array name="wifiServiceOfflineSteps">
+        <item>ادخل كود الشبكة الذي تحصل عليه من ادمن شبكة الانترنت القريبة منك</item>
+        <item>ادخل سعر الكرت الذي تريده</item>
+        <item>قم بتنفيذ العملية للحصول على رقم الكرت الخاص بك</item>
+    </string-array>
+    <string-array name="wifiServiceSteps">
+        <item>ادخل كود الشبكة الذي تحصل عليه من ادمن شبكة الانترنت القريبة منك</item>
+        <item>اختر فئة كرت الشبكة</item>
+        <item>ادخل رقم الجوال ( اختياري)</item>
+        <item>قم بتنفيذ العملية للحصول على رقم الكرت الخاص بك</item>
+    </string-array>
+</resources>

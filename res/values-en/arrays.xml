@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="repeatTitles">
+        <item>Daily</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+    </string-array>
+    <string-array name="weekDays">
+        <item>Saturday</item>
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+    </string-array>
+    <string-array name="wifiServiceOfflineSteps">
+        <item>Enter the network code you receive from the administrator of the nearest WiFi network.</item>
+        <item>Enter card price you want</item>
+        <item>Execute the operation to get your card number</item>
+    </string-array>
+    <string-array name="wifiServiceSteps">
+        <item>Enter the network code you receive from the administrator of the nearest WiFi network.</item>
+        <item>Choose the network card category</item>
+        <item>Enter the mobile number (optional)</item>
+        <item>Execute the operation to get your card number</item>
+    </string-array>
+</resources>

@@ -1,0 +1,47 @@
+.class public final Lns/e;
+.super Ldi/l6;
+.source "r8-map-id-9d2cf2e772365948cb73c6f45a875b059b232ea28441d057c11404613d62ee9a"
+
+
+# static fields
+.field public static final a:Lns/e;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lns/e;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lns/e;->a:Lns/e;
+
+    .line 7
+    .line 8
+    const-string v0, "-549755813888"
+
+    .line 9
+    .line 10
+    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v0, "549755813887"
+
+    .line 14
+    .line 15
+    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+.end method

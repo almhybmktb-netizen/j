@@ -1,0 +1,629 @@
+
+native_lib/libnative-lib.so:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000023624 <Java_com_ahd_jaib_NativeStore_getAppSecret>:
+   23624: d10143ff     	sub	sp, sp, #0x50
+   23628: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   2362c: f9001bf5     	str	x21, [sp, #0x30]
+   23630: a9044ff4     	stp	x20, x19, [sp, #0x40]
+   23634: 910083fd     	add	x29, sp, #0x20
+   23638: d53bd054     	mrs	x20, TPIDR_EL0
+   2363c: aa0003f3     	mov	x19, x0
+   23640: 910003f5     	mov	x21, sp
+   23644: f9401688     	ldr	x8, [x20, #0x28]
+   23648: f81f83a8     	stur	x8, [x29, #-0x8]
+   2364c: 790003ff     	strh	wzr, [sp]
+   23650: 910003e0     	mov	x0, sp
+   23654: 52800da1     	mov	w1, #0x6d               // =109
+   23658: 9400ab52     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   2365c: 910003e0     	mov	x0, sp
+   23660: 52800c21     	mov	w1, #0x61               // =97
+   23664: 9400ab4f     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23668: 910003e0     	mov	x0, sp
+   2366c: 52800dc1     	mov	w1, #0x6e               // =110
+   23670: 9400ab4c     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23674: 910003e0     	mov	x0, sp
+   23678: 52800ce1     	mov	w1, #0x67               // =103
+   2367c: 9400ab49     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23680: 910003e0     	mov	x0, sp
+   23684: 52800da1     	mov	w1, #0x6d               // =109
+   23688: 9400ab46     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   2368c: 910003e0     	mov	x0, sp
+   23690: 52800c21     	mov	w1, #0x61               // =97
+   23694: 9400ab43     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23698: 910003e0     	mov	x0, sp
+   2369c: 52800e61     	mov	w1, #0x73               // =115
+   236a0: 9400ab40     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   236a4: 910003e0     	mov	x0, sp
+   236a8: 52800dc1     	mov	w1, #0x6e               // =110
+   236ac: 9400ab3d     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   236b0: 910003e0     	mov	x0, sp
+   236b4: 52800ce1     	mov	w1, #0x67               // =103
+   236b8: 9400ab3a     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   236bc: 394003e8     	ldrb	w8, [sp]
+   236c0: f9400269     	ldr	x9, [x19]
+   236c4: b24002ab     	orr	x11, x21, #0x1
+   236c8: f9400bea     	ldr	x10, [sp, #0x10]
+   236cc: 7200011f     	tst	w8, #0x1
+   236d0: f9429d28     	ldr	x8, [x9, #0x538]
+   236d4: 9a8a0161     	csel	x1, x11, x10, eq
+   236d8: aa1303e0     	mov	x0, x19
+   236dc: d63f0100     	blr	x8
+   236e0: 394003e8     	ldrb	w8, [sp]
+   236e4: 36000108     	tbz	w8, #0x0, 0x23704 <Java_com_ahd_jaib_NativeStore_getAppSecret+0xe0>
+   236e8: f9400be8     	ldr	x8, [sp, #0x10]
+   236ec: f94003e9     	ldr	x9, [sp]
+   236f0: aa0003f3     	mov	x19, x0
+   236f4: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   236f8: aa0803e0     	mov	x0, x8
+   236fc: 9400ab2d     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23700: aa1303e0     	mov	x0, x19
+   23704: f9401688     	ldr	x8, [x20, #0x28]
+   23708: f85f83a9     	ldur	x9, [x29, #-0x8]
+   2370c: eb09011f     	cmp	x8, x9
+   23710: 54000281     	b.ne	0x23760 <Java_com_ahd_jaib_NativeStore_getAppSecret+0x13c>
+   23714: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+   23718: f9401bf5     	ldr	x21, [sp, #0x30]
+   2371c: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23720: 910143ff     	add	sp, sp, #0x50
+   23724: d65f03c0     	ret
+   23728: 14000001     	b	0x2372c <Java_com_ahd_jaib_NativeStore_getAppSecret+0x108>
+   2372c: 394003e8     	ldrb	w8, [sp]
+   23730: aa0003f3     	mov	x19, x0
+   23734: 360000a8     	tbz	w8, #0x0, 0x23748 <Java_com_ahd_jaib_NativeStore_getAppSecret+0x124>
+   23738: f94003e8     	ldr	x8, [sp]
+   2373c: f9400be0     	ldr	x0, [sp, #0x10]
+   23740: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23744: 9400ab1b     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23748: f9401688     	ldr	x8, [x20, #0x28]
+   2374c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23750: eb09011f     	cmp	x8, x9
+   23754: 54000061     	b.ne	0x23760 <Java_com_ahd_jaib_NativeStore_getAppSecret+0x13c>
+   23758: aa1303e0     	mov	x0, x19
+   2375c: 94009b99     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23760: 9400ab18     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+0000000000023764 <Java_com_ahd_jaib_NativeStore_getAppAuth>:
+   23764: d10183ff     	sub	sp, sp, #0x60
+   23768: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   2376c: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23770: a90457f6     	stp	x22, x21, [sp, #0x40]
+   23774: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23778: 910083fd     	add	x29, sp, #0x20
+   2377c: d53bd054     	mrs	x20, TPIDR_EL0
+   23780: 910003e9     	mov	x9, sp
+   23784: aa0003f3     	mov	x19, x0
+   23788: f9401688     	ldr	x8, [x20, #0x28]
+   2378c: aa1f03f6     	mov	x22, xzr
+   23790: b2400135     	orr	x21, x9, #0x1
+   23794: d503201f     	nop
+   23798: 10f954d7     	adr	x23, 0x16230
+   2379c: 52800bf8     	mov	w24, #0x5f              // =95
+   237a0: f81f83a8     	stur	x8, [x29, #-0x8]
+   237a4: 790003ff     	strh	wzr, [sp]
+   237a8: 38766ae8     	ldrb	w8, [x23, x22]
+   237ac: 910003e0     	mov	x0, sp
+   237b0: 4a180101     	eor	w1, w8, w24
+   237b4: 9400aafb     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   237b8: 910006d6     	add	x22, x22, #0x1
+   237bc: f1009edf     	cmp	x22, #0x27
+   237c0: 54ffff41     	b.ne	0x237a8 <Java_com_ahd_jaib_NativeStore_getAppAuth+0x44>
+   237c4: 394003e8     	ldrb	w8, [sp]
+   237c8: f9400269     	ldr	x9, [x19]
+   237cc: f9400bea     	ldr	x10, [sp, #0x10]
+   237d0: 7200011f     	tst	w8, #0x1
+   237d4: f9429d28     	ldr	x8, [x9, #0x538]
+   237d8: 9a8a02a1     	csel	x1, x21, x10, eq
+   237dc: aa1303e0     	mov	x0, x19
+   237e0: d63f0100     	blr	x8
+   237e4: 394003e8     	ldrb	w8, [sp]
+   237e8: 36000108     	tbz	w8, #0x0, 0x23808 <Java_com_ahd_jaib_NativeStore_getAppAuth+0xa4>
+   237ec: f9400be8     	ldr	x8, [sp, #0x10]
+   237f0: f94003e9     	ldr	x9, [sp]
+   237f4: aa0003f3     	mov	x19, x0
+   237f8: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   237fc: aa0803e0     	mov	x0, x8
+   23800: 9400aaec     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23804: aa1303e0     	mov	x0, x19
+   23808: f9401688     	ldr	x8, [x20, #0x28]
+   2380c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23810: eb09011f     	cmp	x8, x9
+   23814: 540002a1     	b.ne	0x23868 <Java_com_ahd_jaib_NativeStore_getAppAuth+0x104>
+   23818: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   2381c: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23820: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   23824: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23828: 910183ff     	add	sp, sp, #0x60
+   2382c: d65f03c0     	ret
+   23830: 14000001     	b	0x23834 <Java_com_ahd_jaib_NativeStore_getAppAuth+0xd0>
+   23834: 394003e8     	ldrb	w8, [sp]
+   23838: aa0003f3     	mov	x19, x0
+   2383c: 360000a8     	tbz	w8, #0x0, 0x23850 <Java_com_ahd_jaib_NativeStore_getAppAuth+0xec>
+   23840: f94003e8     	ldr	x8, [sp]
+   23844: f9400be0     	ldr	x0, [sp, #0x10]
+   23848: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   2384c: 9400aad9     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23850: f9401688     	ldr	x8, [x20, #0x28]
+   23854: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23858: eb09011f     	cmp	x8, x9
+   2385c: 54000061     	b.ne	0x23868 <Java_com_ahd_jaib_NativeStore_getAppAuth+0x104>
+   23860: aa1303e0     	mov	x0, x19
+   23864: 94009b57     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23868: 9400aad6     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+000000000002386c <Java_com_ahd_jaib_NativeStore_getAppInitValue>:
+   2386c: d10183ff     	sub	sp, sp, #0x60
+   23870: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   23874: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23878: a90457f6     	stp	x22, x21, [sp, #0x40]
+   2387c: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23880: 910083fd     	add	x29, sp, #0x20
+   23884: d53bd054     	mrs	x20, TPIDR_EL0
+   23888: 910003e9     	mov	x9, sp
+   2388c: aa0003f3     	mov	x19, x0
+   23890: f9401688     	ldr	x8, [x20, #0x28]
+   23894: aa1f03f6     	mov	x22, xzr
+   23898: b2400135     	orr	x21, x9, #0x1
+   2389c: d503201f     	nop
+   238a0: 70f94db7     	adr	x23, 0x16257
+   238a4: 52800bf8     	mov	w24, #0x5f              // =95
+   238a8: f81f83a8     	stur	x8, [x29, #-0x8]
+   238ac: 790003ff     	strh	wzr, [sp]
+   238b0: 38766ae8     	ldrb	w8, [x23, x22]
+   238b4: 910003e0     	mov	x0, sp
+   238b8: 4a180101     	eor	w1, w8, w24
+   238bc: 9400aab9     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   238c0: 910006d6     	add	x22, x22, #0x1
+   238c4: f1009adf     	cmp	x22, #0x26
+   238c8: 54ffff41     	b.ne	0x238b0 <Java_com_ahd_jaib_NativeStore_getAppInitValue+0x44>
+   238cc: 394003e8     	ldrb	w8, [sp]
+   238d0: f9400269     	ldr	x9, [x19]
+   238d4: f9400bea     	ldr	x10, [sp, #0x10]
+   238d8: 7200011f     	tst	w8, #0x1
+   238dc: f9429d28     	ldr	x8, [x9, #0x538]
+   238e0: 9a8a02a1     	csel	x1, x21, x10, eq
+   238e4: aa1303e0     	mov	x0, x19
+   238e8: d63f0100     	blr	x8
+   238ec: 394003e8     	ldrb	w8, [sp]
+   238f0: 36000108     	tbz	w8, #0x0, 0x23910 <Java_com_ahd_jaib_NativeStore_getAppInitValue+0xa4>
+   238f4: f9400be8     	ldr	x8, [sp, #0x10]
+   238f8: f94003e9     	ldr	x9, [sp]
+   238fc: aa0003f3     	mov	x19, x0
+   23900: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   23904: aa0803e0     	mov	x0, x8
+   23908: 9400aaaa     	bl	0x4e3b0 <_ZdlPvm@plt>
+   2390c: aa1303e0     	mov	x0, x19
+   23910: f9401688     	ldr	x8, [x20, #0x28]
+   23914: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23918: eb09011f     	cmp	x8, x9
+   2391c: 540002a1     	b.ne	0x23970 <Java_com_ahd_jaib_NativeStore_getAppInitValue+0x104>
+   23920: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   23924: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23928: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   2392c: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23930: 910183ff     	add	sp, sp, #0x60
+   23934: d65f03c0     	ret
+   23938: 14000001     	b	0x2393c <Java_com_ahd_jaib_NativeStore_getAppInitValue+0xd0>
+   2393c: 394003e8     	ldrb	w8, [sp]
+   23940: aa0003f3     	mov	x19, x0
+   23944: 360000a8     	tbz	w8, #0x0, 0x23958 <Java_com_ahd_jaib_NativeStore_getAppInitValue+0xec>
+   23948: f94003e8     	ldr	x8, [sp]
+   2394c: f9400be0     	ldr	x0, [sp, #0x10]
+   23950: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23954: 9400aa97     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23958: f9401688     	ldr	x8, [x20, #0x28]
+   2395c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23960: eb09011f     	cmp	x8, x9
+   23964: 54000061     	b.ne	0x23970 <Java_com_ahd_jaib_NativeStore_getAppInitValue+0x104>
+   23968: aa1303e0     	mov	x0, x19
+   2396c: 94009b15     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23970: 9400aa94     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+0000000000023974 <Java_com_ahd_jaib_NativeStore_getAppInitKey>:
+   23974: d10183ff     	sub	sp, sp, #0x60
+   23978: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   2397c: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23980: a90457f6     	stp	x22, x21, [sp, #0x40]
+   23984: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23988: 910083fd     	add	x29, sp, #0x20
+   2398c: d53bd054     	mrs	x20, TPIDR_EL0
+   23990: 910003e9     	mov	x9, sp
+   23994: aa0003f3     	mov	x19, x0
+   23998: f9401688     	ldr	x8, [x20, #0x28]
+   2399c: aa1f03f6     	mov	x22, xzr
+   239a0: b2400135     	orr	x21, x9, #0x1
+   239a4: d503201f     	nop
+   239a8: 30f946b7     	adr	x23, 0x1627d
+   239ac: 52800bf8     	mov	w24, #0x5f              // =95
+   239b0: f81f83a8     	stur	x8, [x29, #-0x8]
+   239b4: 790003ff     	strh	wzr, [sp]
+   239b8: 38766ae8     	ldrb	w8, [x23, x22]
+   239bc: 910003e0     	mov	x0, sp
+   239c0: 4a180101     	eor	w1, w8, w24
+   239c4: 9400aa77     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   239c8: 910006d6     	add	x22, x22, #0x1
+   239cc: f100b2df     	cmp	x22, #0x2c
+   239d0: 54ffff41     	b.ne	0x239b8 <Java_com_ahd_jaib_NativeStore_getAppInitKey+0x44>
+   239d4: 394003e8     	ldrb	w8, [sp]
+   239d8: f9400269     	ldr	x9, [x19]
+   239dc: f9400bea     	ldr	x10, [sp, #0x10]
+   239e0: 7200011f     	tst	w8, #0x1
+   239e4: f9429d28     	ldr	x8, [x9, #0x538]
+   239e8: 9a8a02a1     	csel	x1, x21, x10, eq
+   239ec: aa1303e0     	mov	x0, x19
+   239f0: d63f0100     	blr	x8
+   239f4: 394003e8     	ldrb	w8, [sp]
+   239f8: 36000108     	tbz	w8, #0x0, 0x23a18 <Java_com_ahd_jaib_NativeStore_getAppInitKey+0xa4>
+   239fc: f9400be8     	ldr	x8, [sp, #0x10]
+   23a00: f94003e9     	ldr	x9, [sp]
+   23a04: aa0003f3     	mov	x19, x0
+   23a08: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   23a0c: aa0803e0     	mov	x0, x8
+   23a10: 9400aa68     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23a14: aa1303e0     	mov	x0, x19
+   23a18: f9401688     	ldr	x8, [x20, #0x28]
+   23a1c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23a20: eb09011f     	cmp	x8, x9
+   23a24: 540002a1     	b.ne	0x23a78 <Java_com_ahd_jaib_NativeStore_getAppInitKey+0x104>
+   23a28: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   23a2c: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23a30: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   23a34: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23a38: 910183ff     	add	sp, sp, #0x60
+   23a3c: d65f03c0     	ret
+   23a40: 14000001     	b	0x23a44 <Java_com_ahd_jaib_NativeStore_getAppInitKey+0xd0>
+   23a44: 394003e8     	ldrb	w8, [sp]
+   23a48: aa0003f3     	mov	x19, x0
+   23a4c: 360000a8     	tbz	w8, #0x0, 0x23a60 <Java_com_ahd_jaib_NativeStore_getAppInitKey+0xec>
+   23a50: f94003e8     	ldr	x8, [sp]
+   23a54: f9400be0     	ldr	x0, [sp, #0x10]
+   23a58: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23a5c: 9400aa55     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23a60: f9401688     	ldr	x8, [x20, #0x28]
+   23a64: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23a68: eb09011f     	cmp	x8, x9
+   23a6c: 54000061     	b.ne	0x23a78 <Java_com_ahd_jaib_NativeStore_getAppInitKey+0x104>
+   23a70: aa1303e0     	mov	x0, x19
+   23a74: 94009ad3     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23a78: 9400aa52     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+0000000000023a7c <Java_com_ahd_jaib_NativeStore_getAppInitIv>:
+   23a7c: d10183ff     	sub	sp, sp, #0x60
+   23a80: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   23a84: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23a88: a90457f6     	stp	x22, x21, [sp, #0x40]
+   23a8c: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23a90: 910083fd     	add	x29, sp, #0x20
+   23a94: d53bd054     	mrs	x20, TPIDR_EL0
+   23a98: 910003e9     	mov	x9, sp
+   23a9c: aa0003f3     	mov	x19, x0
+   23aa0: f9401688     	ldr	x8, [x20, #0x28]
+   23aa4: aa1f03f6     	mov	x22, xzr
+   23aa8: b2400135     	orr	x21, x9, #0x1
+   23aac: d503201f     	nop
+   23ab0: 30f93fd7     	adr	x23, 0x162a9
+   23ab4: 52800bf8     	mov	w24, #0x5f              // =95
+   23ab8: f81f83a8     	stur	x8, [x29, #-0x8]
+   23abc: 790003ff     	strh	wzr, [sp]
+   23ac0: 38766ae8     	ldrb	w8, [x23, x22]
+   23ac4: 910003e0     	mov	x0, sp
+   23ac8: 4a180101     	eor	w1, w8, w24
+   23acc: 9400aa35     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23ad0: 910006d6     	add	x22, x22, #0x1
+   23ad4: f10062df     	cmp	x22, #0x18
+   23ad8: 54ffff41     	b.ne	0x23ac0 <Java_com_ahd_jaib_NativeStore_getAppInitIv+0x44>
+   23adc: 394003e8     	ldrb	w8, [sp]
+   23ae0: f9400269     	ldr	x9, [x19]
+   23ae4: f9400bea     	ldr	x10, [sp, #0x10]
+   23ae8: 7200011f     	tst	w8, #0x1
+   23aec: f9429d28     	ldr	x8, [x9, #0x538]
+   23af0: 9a8a02a1     	csel	x1, x21, x10, eq
+   23af4: aa1303e0     	mov	x0, x19
+   23af8: d63f0100     	blr	x8
+   23afc: 394003e8     	ldrb	w8, [sp]
+   23b00: 36000108     	tbz	w8, #0x0, 0x23b20 <Java_com_ahd_jaib_NativeStore_getAppInitIv+0xa4>
+   23b04: f9400be8     	ldr	x8, [sp, #0x10]
+   23b08: f94003e9     	ldr	x9, [sp]
+   23b0c: aa0003f3     	mov	x19, x0
+   23b10: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   23b14: aa0803e0     	mov	x0, x8
+   23b18: 9400aa26     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23b1c: aa1303e0     	mov	x0, x19
+   23b20: f9401688     	ldr	x8, [x20, #0x28]
+   23b24: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23b28: eb09011f     	cmp	x8, x9
+   23b2c: 540002a1     	b.ne	0x23b80 <Java_com_ahd_jaib_NativeStore_getAppInitIv+0x104>
+   23b30: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   23b34: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23b38: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   23b3c: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23b40: 910183ff     	add	sp, sp, #0x60
+   23b44: d65f03c0     	ret
+   23b48: 14000001     	b	0x23b4c <Java_com_ahd_jaib_NativeStore_getAppInitIv+0xd0>
+   23b4c: 394003e8     	ldrb	w8, [sp]
+   23b50: aa0003f3     	mov	x19, x0
+   23b54: 360000a8     	tbz	w8, #0x0, 0x23b68 <Java_com_ahd_jaib_NativeStore_getAppInitIv+0xec>
+   23b58: f94003e8     	ldr	x8, [sp]
+   23b5c: f9400be0     	ldr	x0, [sp, #0x10]
+   23b60: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23b64: 9400aa13     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23b68: f9401688     	ldr	x8, [x20, #0x28]
+   23b6c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23b70: eb09011f     	cmp	x8, x9
+   23b74: 54000061     	b.ne	0x23b80 <Java_com_ahd_jaib_NativeStore_getAppInitIv+0x104>
+   23b78: aa1303e0     	mov	x0, x19
+   23b7c: 94009a91     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23b80: 9400aa10     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+0000000000023b84 <Java_com_ahd_jaib_NativeStore_getAppKey>:
+   23b84: d10183ff     	sub	sp, sp, #0x60
+   23b88: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   23b8c: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23b90: a90457f6     	stp	x22, x21, [sp, #0x40]
+   23b94: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23b98: 910083fd     	add	x29, sp, #0x20
+   23b9c: d53bd054     	mrs	x20, TPIDR_EL0
+   23ba0: 910003e9     	mov	x9, sp
+   23ba4: aa0003f3     	mov	x19, x0
+   23ba8: f9401688     	ldr	x8, [x20, #0x28]
+   23bac: aa1f03f6     	mov	x22, xzr
+   23bb0: b2400135     	orr	x21, x9, #0x1
+   23bb4: d503201f     	nop
+   23bb8: 30f93857     	adr	x23, 0x162c1
+   23bbc: 52800bf8     	mov	w24, #0x5f              // =95
+   23bc0: f81f83a8     	stur	x8, [x29, #-0x8]
+   23bc4: 790003ff     	strh	wzr, [sp]
+   23bc8: 38766ae8     	ldrb	w8, [x23, x22]
+   23bcc: 910003e0     	mov	x0, sp
+   23bd0: 4a180101     	eor	w1, w8, w24
+   23bd4: 9400a9f3     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23bd8: 910006d6     	add	x22, x22, #0x1
+   23bdc: f100b2df     	cmp	x22, #0x2c
+   23be0: 54ffff41     	b.ne	0x23bc8 <Java_com_ahd_jaib_NativeStore_getAppKey+0x44>
+   23be4: 394003e8     	ldrb	w8, [sp]
+   23be8: f9400269     	ldr	x9, [x19]
+   23bec: f9400bea     	ldr	x10, [sp, #0x10]
+   23bf0: 7200011f     	tst	w8, #0x1
+   23bf4: f9429d28     	ldr	x8, [x9, #0x538]
+   23bf8: 9a8a02a1     	csel	x1, x21, x10, eq
+   23bfc: aa1303e0     	mov	x0, x19
+   23c00: d63f0100     	blr	x8
+   23c04: 394003e8     	ldrb	w8, [sp]
+   23c08: 36000108     	tbz	w8, #0x0, 0x23c28 <Java_com_ahd_jaib_NativeStore_getAppKey+0xa4>
+   23c0c: f9400be8     	ldr	x8, [sp, #0x10]
+   23c10: f94003e9     	ldr	x9, [sp]
+   23c14: aa0003f3     	mov	x19, x0
+   23c18: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   23c1c: aa0803e0     	mov	x0, x8
+   23c20: 9400a9e4     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23c24: aa1303e0     	mov	x0, x19
+   23c28: f9401688     	ldr	x8, [x20, #0x28]
+   23c2c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23c30: eb09011f     	cmp	x8, x9
+   23c34: 540002a1     	b.ne	0x23c88 <Java_com_ahd_jaib_NativeStore_getAppKey+0x104>
+   23c38: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   23c3c: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23c40: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   23c44: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23c48: 910183ff     	add	sp, sp, #0x60
+   23c4c: d65f03c0     	ret
+   23c50: 14000001     	b	0x23c54 <Java_com_ahd_jaib_NativeStore_getAppKey+0xd0>
+   23c54: 394003e8     	ldrb	w8, [sp]
+   23c58: aa0003f3     	mov	x19, x0
+   23c5c: 360000a8     	tbz	w8, #0x0, 0x23c70 <Java_com_ahd_jaib_NativeStore_getAppKey+0xec>
+   23c60: f94003e8     	ldr	x8, [sp]
+   23c64: f9400be0     	ldr	x0, [sp, #0x10]
+   23c68: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23c6c: 9400a9d1     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23c70: f9401688     	ldr	x8, [x20, #0x28]
+   23c74: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23c78: eb09011f     	cmp	x8, x9
+   23c7c: 54000061     	b.ne	0x23c88 <Java_com_ahd_jaib_NativeStore_getAppKey+0x104>
+   23c80: aa1303e0     	mov	x0, x19
+   23c84: 94009a4f     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23c88: 9400a9ce     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+0000000000023c8c <Java_com_ahd_jaib_NativeStore_getAppIv>:
+   23c8c: d10183ff     	sub	sp, sp, #0x60
+   23c90: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   23c94: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23c98: a90457f6     	stp	x22, x21, [sp, #0x40]
+   23c9c: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23ca0: 910083fd     	add	x29, sp, #0x20
+   23ca4: d53bd054     	mrs	x20, TPIDR_EL0
+   23ca8: 910003e9     	mov	x9, sp
+   23cac: aa0003f3     	mov	x19, x0
+   23cb0: f9401688     	ldr	x8, [x20, #0x28]
+   23cb4: aa1f03f6     	mov	x22, xzr
+   23cb8: b2400135     	orr	x21, x9, #0x1
+   23cbc: d503201f     	nop
+   23cc0: 30f93177     	adr	x23, 0x162ed
+   23cc4: 52800bf8     	mov	w24, #0x5f              // =95
+   23cc8: f81f83a8     	stur	x8, [x29, #-0x8]
+   23ccc: 790003ff     	strh	wzr, [sp]
+   23cd0: 38766ae8     	ldrb	w8, [x23, x22]
+   23cd4: 910003e0     	mov	x0, sp
+   23cd8: 4a180101     	eor	w1, w8, w24
+   23cdc: 9400a9b1     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23ce0: 910006d6     	add	x22, x22, #0x1
+   23ce4: f10062df     	cmp	x22, #0x18
+   23ce8: 54ffff41     	b.ne	0x23cd0 <Java_com_ahd_jaib_NativeStore_getAppIv+0x44>
+   23cec: 394003e8     	ldrb	w8, [sp]
+   23cf0: f9400269     	ldr	x9, [x19]
+   23cf4: f9400bea     	ldr	x10, [sp, #0x10]
+   23cf8: 7200011f     	tst	w8, #0x1
+   23cfc: f9429d28     	ldr	x8, [x9, #0x538]
+   23d00: 9a8a02a1     	csel	x1, x21, x10, eq
+   23d04: aa1303e0     	mov	x0, x19
+   23d08: d63f0100     	blr	x8
+   23d0c: 394003e8     	ldrb	w8, [sp]
+   23d10: 36000108     	tbz	w8, #0x0, 0x23d30 <Java_com_ahd_jaib_NativeStore_getAppIv+0xa4>
+   23d14: f9400be8     	ldr	x8, [sp, #0x10]
+   23d18: f94003e9     	ldr	x9, [sp]
+   23d1c: aa0003f3     	mov	x19, x0
+   23d20: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   23d24: aa0803e0     	mov	x0, x8
+   23d28: 9400a9a2     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23d2c: aa1303e0     	mov	x0, x19
+   23d30: f9401688     	ldr	x8, [x20, #0x28]
+   23d34: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23d38: eb09011f     	cmp	x8, x9
+   23d3c: 540002a1     	b.ne	0x23d90 <Java_com_ahd_jaib_NativeStore_getAppIv+0x104>
+   23d40: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   23d44: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23d48: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   23d4c: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23d50: 910183ff     	add	sp, sp, #0x60
+   23d54: d65f03c0     	ret
+   23d58: 14000001     	b	0x23d5c <Java_com_ahd_jaib_NativeStore_getAppIv+0xd0>
+   23d5c: 394003e8     	ldrb	w8, [sp]
+   23d60: aa0003f3     	mov	x19, x0
+   23d64: 360000a8     	tbz	w8, #0x0, 0x23d78 <Java_com_ahd_jaib_NativeStore_getAppIv+0xec>
+   23d68: f94003e8     	ldr	x8, [sp]
+   23d6c: f9400be0     	ldr	x0, [sp, #0x10]
+   23d70: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23d74: 9400a98f     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23d78: f9401688     	ldr	x8, [x20, #0x28]
+   23d7c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23d80: eb09011f     	cmp	x8, x9
+   23d84: 54000061     	b.ne	0x23d90 <Java_com_ahd_jaib_NativeStore_getAppIv+0x104>
+   23d88: aa1303e0     	mov	x0, x19
+   23d8c: 94009a0d     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23d90: 9400a98c     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+0000000000023d94 <Java_com_ahd_jaib_NativeStore_getPosKey>:
+   23d94: d10183ff     	sub	sp, sp, #0x60
+   23d98: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   23d9c: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23da0: a90457f6     	stp	x22, x21, [sp, #0x40]
+   23da4: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23da8: 910083fd     	add	x29, sp, #0x20
+   23dac: d53bd054     	mrs	x20, TPIDR_EL0
+   23db0: 910003e9     	mov	x9, sp
+   23db4: aa0003f3     	mov	x19, x0
+   23db8: f9401688     	ldr	x8, [x20, #0x28]
+   23dbc: aa1f03f6     	mov	x22, xzr
+   23dc0: b2400135     	orr	x21, x9, #0x1
+   23dc4: d503201f     	nop
+   23dc8: 30f929f7     	adr	x23, 0x16305
+   23dcc: 52800bf8     	mov	w24, #0x5f              // =95
+   23dd0: f81f83a8     	stur	x8, [x29, #-0x8]
+   23dd4: 790003ff     	strh	wzr, [sp]
+   23dd8: 38766ae8     	ldrb	w8, [x23, x22]
+   23ddc: 910003e0     	mov	x0, sp
+   23de0: 4a180101     	eor	w1, w8, w24
+   23de4: 9400a96f     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23de8: 910006d6     	add	x22, x22, #0x1
+   23dec: f100b2df     	cmp	x22, #0x2c
+   23df0: 54ffff41     	b.ne	0x23dd8 <Java_com_ahd_jaib_NativeStore_getPosKey+0x44>
+   23df4: 394003e8     	ldrb	w8, [sp]
+   23df8: f9400269     	ldr	x9, [x19]
+   23dfc: f9400bea     	ldr	x10, [sp, #0x10]
+   23e00: 7200011f     	tst	w8, #0x1
+   23e04: f9429d28     	ldr	x8, [x9, #0x538]
+   23e08: 9a8a02a1     	csel	x1, x21, x10, eq
+   23e0c: aa1303e0     	mov	x0, x19
+   23e10: d63f0100     	blr	x8
+   23e14: 394003e8     	ldrb	w8, [sp]
+   23e18: 36000108     	tbz	w8, #0x0, 0x23e38 <Java_com_ahd_jaib_NativeStore_getPosKey+0xa4>
+   23e1c: f9400be8     	ldr	x8, [sp, #0x10]
+   23e20: f94003e9     	ldr	x9, [sp]
+   23e24: aa0003f3     	mov	x19, x0
+   23e28: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   23e2c: aa0803e0     	mov	x0, x8
+   23e30: 9400a960     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23e34: aa1303e0     	mov	x0, x19
+   23e38: f9401688     	ldr	x8, [x20, #0x28]
+   23e3c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23e40: eb09011f     	cmp	x8, x9
+   23e44: 540002a1     	b.ne	0x23e98 <Java_com_ahd_jaib_NativeStore_getPosKey+0x104>
+   23e48: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   23e4c: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23e50: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   23e54: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23e58: 910183ff     	add	sp, sp, #0x60
+   23e5c: d65f03c0     	ret
+   23e60: 14000001     	b	0x23e64 <Java_com_ahd_jaib_NativeStore_getPosKey+0xd0>
+   23e64: 394003e8     	ldrb	w8, [sp]
+   23e68: aa0003f3     	mov	x19, x0
+   23e6c: 360000a8     	tbz	w8, #0x0, 0x23e80 <Java_com_ahd_jaib_NativeStore_getPosKey+0xec>
+   23e70: f94003e8     	ldr	x8, [sp]
+   23e74: f9400be0     	ldr	x0, [sp, #0x10]
+   23e78: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23e7c: 9400a94d     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23e80: f9401688     	ldr	x8, [x20, #0x28]
+   23e84: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23e88: eb09011f     	cmp	x8, x9
+   23e8c: 54000061     	b.ne	0x23e98 <Java_com_ahd_jaib_NativeStore_getPosKey+0x104>
+   23e90: aa1303e0     	mov	x0, x19
+   23e94: 940099cb     	bl	0x4a5c0 <__emutls_get_address+0x9e8>
+   23e98: 9400a94a     	bl	0x4e3c0 <__stack_chk_fail@plt>
+
+0000000000023e9c <Java_com_ahd_jaib_NativeStore_getPosIv>:
+   23e9c: d10183ff     	sub	sp, sp, #0x60
+   23ea0: a9027bfd     	stp	x29, x30, [sp, #0x20]
+   23ea4: a9035ff8     	stp	x24, x23, [sp, #0x30]
+   23ea8: a90457f6     	stp	x22, x21, [sp, #0x40]
+   23eac: a9054ff4     	stp	x20, x19, [sp, #0x50]
+   23eb0: 910083fd     	add	x29, sp, #0x20
+   23eb4: d53bd054     	mrs	x20, TPIDR_EL0
+   23eb8: 910003e9     	mov	x9, sp
+   23ebc: aa0003f3     	mov	x19, x0
+   23ec0: f9401688     	ldr	x8, [x20, #0x28]
+   23ec4: aa1f03f6     	mov	x22, xzr
+   23ec8: b2400135     	orr	x21, x9, #0x1
+   23ecc: d503201f     	nop
+   23ed0: 30f92317     	adr	x23, 0x16331
+   23ed4: 52800bf8     	mov	w24, #0x5f              // =95
+   23ed8: f81f83a8     	stur	x8, [x29, #-0x8]
+   23edc: 790003ff     	strh	wzr, [sp]
+   23ee0: 38766ae8     	ldrb	w8, [x23, x22]
+   23ee4: 910003e0     	mov	x0, sp
+   23ee8: 4a180101     	eor	w1, w8, w24
+   23eec: 9400a92d     	bl	0x4e3a0 <_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc@plt>
+   23ef0: 910006d6     	add	x22, x22, #0x1
+   23ef4: f10062df     	cmp	x22, #0x18
+   23ef8: 54ffff41     	b.ne	0x23ee0 <Java_com_ahd_jaib_NativeStore_getPosIv+0x44>
+   23efc: 394003e8     	ldrb	w8, [sp]
+   23f00: f9400269     	ldr	x9, [x19]
+   23f04: f9400bea     	ldr	x10, [sp, #0x10]
+   23f08: 7200011f     	tst	w8, #0x1
+   23f0c: f9429d28     	ldr	x8, [x9, #0x538]
+   23f10: 9a8a02a1     	csel	x1, x21, x10, eq
+   23f14: aa1303e0     	mov	x0, x19
+   23f18: d63f0100     	blr	x8
+   23f1c: 394003e8     	ldrb	w8, [sp]
+   23f20: 36000108     	tbz	w8, #0x0, 0x23f40 <Java_com_ahd_jaib_NativeStore_getPosIv+0xa4>
+   23f24: f9400be8     	ldr	x8, [sp, #0x10]
+   23f28: f94003e9     	ldr	x9, [sp]
+   23f2c: aa0003f3     	mov	x19, x0
+   23f30: 927ff921     	and	x1, x9, #0xfffffffffffffffe
+   23f34: aa0803e0     	mov	x0, x8
+   23f38: 9400a91e     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23f3c: aa1303e0     	mov	x0, x19
+   23f40: f9401688     	ldr	x8, [x20, #0x28]
+   23f44: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23f48: eb09011f     	cmp	x8, x9
+   23f4c: 540002a1     	b.ne	0x23fa0 <Java_com_ahd_jaib_NativeStore_getPosIv+0x104>
+   23f50: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   23f54: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   23f58: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   23f5c: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+   23f60: 910183ff     	add	sp, sp, #0x60
+   23f64: d65f03c0     	ret
+   23f68: 14000001     	b	0x23f6c <Java_com_ahd_jaib_NativeStore_getPosIv+0xd0>
+   23f6c: 394003e8     	ldrb	w8, [sp]
+   23f70: aa0003f3     	mov	x19, x0
+   23f74: 360000a8     	tbz	w8, #0x0, 0x23f88 <Java_com_ahd_jaib_NativeStore_getPosIv+0xec>
+   23f78: f94003e8     	ldr	x8, [sp]
+   23f7c: f9400be0     	ldr	x0, [sp, #0x10]
+   23f80: 927ff901     	and	x1, x8, #0xfffffffffffffffe
+   23f84: 9400a90b     	bl	0x4e3b0 <_ZdlPvm@plt>
+   23f88: f9401688     	ldr	x8, [x20, #0x28]
+   23f8c: f85f83a9     	ldur	x9, [x29, #-0x8]
+   23f90: eb09011f     	cmp	x8, x9
+   23f94: 54000061     	b.ne	0x23fa0 <Java_com_ahd_jaib_NativeStore_getPosIv+0x104>
+   23f98: aa1303e0     	mov	x0, x19
+   23f9c: 94009989     	bl	0x4a5c0 <__emutls_get_address+0x9e8>

@@ -1,0 +1,13 @@
+28:00000000000235b0 <decrypt(unsigned char const*, unsigned long)>:
+34:   235c4: b4000161     	cbz	x1, 0x235f0 <decrypt(unsigned char const*, unsigned long)+0x40>
+44:   235ec: 54ffff61     	b.ne	0x235d8 <decrypt(unsigned char const*, unsigned long)+0x28>
+51:   23608: 360000a8     	tbz	w8, #0x0, 0x2361c <decrypt(unsigned char const*, unsigned long)+0x6c>
+59:0000000000023624 <Java_com_ahd_jaib_NativeStore_getAppSecret>:
+141:0000000000023764 <Java_com_ahd_jaib_NativeStore_getAppAuth>:
+209:000000000002386c <Java_com_ahd_jaib_NativeStore_getAppInitValue>:
+277:0000000000023974 <Java_com_ahd_jaib_NativeStore_getAppInitKey>:
+345:0000000000023a7c <Java_com_ahd_jaib_NativeStore_getAppInitIv>:
+413:0000000000023b84 <Java_com_ahd_jaib_NativeStore_getAppKey>:
+481:0000000000023c8c <Java_com_ahd_jaib_NativeStore_getAppIv>:
+549:0000000000023d94 <Java_com_ahd_jaib_NativeStore_getPosKey>:
+617:0000000000023e9c <Java_com_ahd_jaib_NativeStore_getPosIv>:

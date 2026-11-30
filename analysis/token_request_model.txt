@@ -1,0 +1,260 @@
+.class public final Ld6/d0;
+.super Ljava/lang/Object;
+.source "r8-map-id-9d2cf2e772365948cb73c6f45a875b059b232ea28441d057c11404613d62ee9a"
+
+# interfaces
+.implements Ld6/g;
+
+
+# instance fields
+.field public final a:Ld6/i0;
+
+.field public final b:Le6/a;
+
+.field public final c:Lmq/y;
+
+.field public final d:Ld6/r;
+
+.field public final e:Lvq/c;
+
+.field public f:I
+
+.field public g:Lmq/r1;
+
+.field public final h:Ld6/e0;
+
+.field public final i:Ljk/t;
+
+.field public final j:Len/o;
+
+.field public final k:Len/o;
+
+.field public final l:Lm8/i;
+
+
+# direct methods
+.method public constructor <init>(Ld6/i0;Ljava/util/List;Le6/a;Lmq/y;)V
+    .locals 2
+
+    .line 1
+    const-string v0, "scope"
+
+    .line 2
+    .line 3
+    invoke-static {p4, v0}, Ltn/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, Ld6/d0;->a:Ld6/i0;
+
+    .line 10
+    .line 11
+    iput-object p3, p0, Ld6/d0;->b:Le6/a;
+
+    .line 12
+    .line 13
+    iput-object p4, p0, Ld6/d0;->c:Lmq/y;
+
+    .line 14
+    .line 15
+    new-instance p1, La1/p2;
+
+    .line 16
+    .line 17
+    const/4 p3, 0x6
+
+    .line 18
+    const/4 v0, 0x0
+
+    .line 19
+    invoke-direct {p1, p0, v0, p3}, La1/p2;-><init>(Ljava/lang/Object;Lin/c;I)V
+
+    .line 20
+    .line 21
+    .line 22
+    new-instance p3, Ld6/r;
+
+    .line 23
+    .line 24
+    invoke-direct {p3, p1}, Ld6/r;-><init>(Lsn/n;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iput-object p3, p0, Ld6/d0;->d:Ld6/r;
+
+    .line 28
+    .line 29
+    invoke-static {}, Lvq/d;->a()Lvq/c;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p1
+
+    .line 33
+    iput-object p1, p0, Ld6/d0;->e:Lvq/c;
+
+    .line 34
+    .line 35
+    new-instance p1, Ld6/e0;
+
+    .line 36
+    .line 37
+    invoke-direct {p1}, Ld6/e0;-><init>()V
+
+    .line 38
+    .line 39
+    .line 40
+    iput-object p1, p0, Ld6/d0;->h:Ld6/e0;
+
+    .line 41
+    .line 42
+    new-instance p1, Ljk/t;
+
+    .line 43
+    .line 44
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    .line 45
+    .line 46
+    .line 47
+    iput-object p0, p1, Ljk/t;->a0:Ljava/lang/Object;
+
+    .line 48
+    .line 49
+    invoke-static {}, Lvq/d;->a()Lvq/c;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p3
+
+    .line 53
+    iput-object p3, p1, Ljk/t;->X:Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    invoke-static {}, Lmq/a0;->a()Lmq/q;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p3
+
+    .line 59
+    iput-object p3, p1, Ljk/t;->Y:Ljava/lang/Object;
+
+    .line 60
+    .line 61
+    check-cast p2, Ljava/lang/Iterable;
+
+    .line 62
+    .line 63
+    invoke-static {p2}, Lfn/q;->j0(Ljava/lang/Iterable;)Ljava/util/List;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p2
+
+    .line 67
+    iput-object p2, p1, Ljk/t;->Z:Ljava/lang/Object;
+
+    .line 68
+    .line 69
+    iput-object p1, p0, Ld6/d0;->i:Ljk/t;
+
+    .line 70
+    .line 71
+    new-instance p1, Ld6/l;
+
+    .line 72
+    .line 73
+    const/4 p2, 0x1
+
+    .line 74
+    invoke-direct {p1, p0, p2}, Ld6/l;-><init>(Ld6/d0;I)V
+
+    .line 75
+    .line 76
+    .line 77
+    invoke-static {p1}, Lci/rg;->b(Lsn/a;)Len/o;
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-object p1
+
+    .line 81
+    iput-object p1, p0, Ld6/d0;->j:Len/o;
+
+    .line 82
+    .line 83
+    new-instance p1, Ld6/l;
+
+    .line 84
+    .line 85
+    const/4 p2, 0x0
+
+    .line 86
+    invoke-direct {p1, p0, p2}, Ld6/l;-><init>(Ld6/d0;I)V
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-static {p1}, Lci/rg;->b(Lsn/a;)Len/o;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object p1
+
+    .line 93
+    iput-object p1, p0, Ld6/d0;->k:Len/o;
+
+    .line 94
+    .line 95
+    new-instance p1, Lm8/i;
+
+    .line 96
+    .line 97
+    new-instance p2, Lap/c;
+
+    .line 98
+    .line 99
+    const/4 p3, 0x3
+
+    .line 100
+    invoke-direct {p2, p3, p0}, Lap/c;-><init>(ILjava/lang/Object;)V
+
+    .line 101
+    .line 102
+    .line 103
+    new-instance p3, Lad/p;
+
+    .line 104
+    .line 105
+    const/16 v1, 0xa
+
+    .line 106
+    .line 107
+    invoke-direct {p3, p0, v0, v1}, Lad/p;-><init>(Ljava/lang/Object;Lin/c;I)V
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-direct {p1, p4, p2, p3}, Lm8/i;-><init>(Lmq/y;Lap/c;Lad/p;)V
+
+    .line 111
+    .line 112
+    .line 113
+    iput-object p1, p0, Ld6/d0;->l:Lm8/i;
+
+    .line 114
